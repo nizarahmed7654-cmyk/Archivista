@@ -11,6 +11,19 @@ Archivista 3 is a Unity application for turning a 2D house plan into an editable
 
 The repository also contains Unity Asset Store and sample assets used by the project.
 
+## Floor plan image engine
+
+`FloorPlanEngine` contains the Python image analyzer, its PyInstaller configuration, and the existing `build` and `dist` outputs. It reads a floor plan image, detects wall segments and openings, classifies gaps as windows or doors, and writes `data.json` with the detected lines in pixel coordinates.
+
+The rebuild command in `FloorPlanEngine/rebuild.txt` is intended to run with `FloorPlanEngine` as the current directory. Install Python with `numpy`, `opencv-python`, and `pyinstaller`, then run:
+
+```powershell
+Set-Location FloorPlanEngine
+pyinstaller --onefile FloorPlanGen.py
+```
+
+PyInstaller writes the rebuilt executable to `FloorPlanEngine/dist/FloorPlanGen.exe`. The Unity project launches the copy at `Assets/StreamingAssets/FloorPlanGen.exe` and reads `data.json` from that same folder, so copy the rebuilt executable there when updating the Unity app's analyzer.
+
 ## Open the Unity project
 
 1. Install Unity Hub and Unity Editor **6000.3.5f1**.
