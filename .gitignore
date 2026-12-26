@@ -32,5 +32,9 @@ ExportedObj/
 *.unitypackage
 sysinfo.txt
 
-# Local build output
-My3DApp/
+# Keep the packaged Windows build. Its 2.6 GB data file is stored as
+# Git LFS chunks and rebuilt with Restore-My3DApp.ps1 after checkout.
+!My3DApp/UserSettings/
+!My3DApp/UserSettings/**
+!My3DApp/**/*.pdb
+My3DApp/Archivista3_Data/sharedassets0.assets.resS

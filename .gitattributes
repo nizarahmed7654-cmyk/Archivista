@@ -1,0 +1,2 @@
+My3DApp/Archivista3_Data/sharedassets0.assets.resS.part* filter=lfs diff=lfs merge=lfs -text
+My3DApp/Archivista3_Data/sharedassets0.assets filter=lfs diff=lfs merge=lfs -text
